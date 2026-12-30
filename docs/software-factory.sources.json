@@ -53,7 +53,10 @@
         "agent-compatibility/skills/check-agent-compatibility/SKILL.md",
         "cli-for-agent/skills/cli-for-agents/SKILL.md",
         "pstack/skills/show-me-your-work/SKILL.md",
-        "pstack/skills/tdd/SKILL.md"
+        "pstack/skills/tdd/SKILL.md",
+        "pstack/skills/setup-pstack/SKILL.md",
+        "pstack/skills/poteto-mode/SKILL.md",
+        "pstack/skills/make-bot-ui/SKILL.md"
       ],
       "id": "cursor-plugins",
       "classification": "workflow",
@@ -339,5 +342,65 @@
       "readme": "README.md",
       "verification": "author-reported-benchmarks-only"
     }
+  },
+  "operational_gate_review": {
+    "reviewed_at_utc": "2026-12-30T16:06:37+00:00",
+    "scope": "Additional documentary evidence for existing entries; no new catalog item, no execution, no deployment or installation. Author-reported productivity statistics unverified.",
+    "pstack": {
+      "existing_repo": "cursor/plugins",
+      "commit": "af458a9b16b38f5777f6961c27cd628910380dfa",
+      "skill_paths": [
+        "pstack/skills/setup-pstack/SKILL.md",
+        "pstack/skills/poteto-mode/SKILL.md",
+        "pstack/skills/make-bot-ui/SKILL.md"
+      ],
+      "guide": "pstack/docs/guide/02-poteto-mode.md",
+      "playbook_paths": [
+        "pstack/skills/poteto-mode/playbooks/authoring-a-skill.md",
+        "pstack/skills/poteto-mode/playbooks/autonomous-run.md",
+        "pstack/skills/poteto-mode/playbooks/autopilot-full.md",
+        "pstack/skills/poteto-mode/playbooks/autopilot-stack.md",
+        "pstack/skills/poteto-mode/playbooks/babysit.md",
+        "pstack/skills/poteto-mode/playbooks/bug-fix.md",
+        "pstack/skills/poteto-mode/playbooks/eval.md",
+        "pstack/skills/poteto-mode/playbooks/feature.md",
+        "pstack/skills/poteto-mode/playbooks/hillclimb.md",
+        "pstack/skills/poteto-mode/playbooks/investigation.md",
+        "pstack/skills/poteto-mode/playbooks/multi-phase-plan.md",
+        "pstack/skills/poteto-mode/playbooks/opening-a-pr.md",
+        "pstack/skills/poteto-mode/playbooks/pause-safely.md",
+        "pstack/skills/poteto-mode/playbooks/perf-issue.md",
+        "pstack/skills/poteto-mode/playbooks/prototype.md",
+        "pstack/skills/poteto-mode/playbooks/refactoring.md",
+        "pstack/skills/poteto-mode/playbooks/runtime-forensics.md",
+        "pstack/skills/poteto-mode/playbooks/session-pickup.md",
+        "pstack/skills/poteto-mode/playbooks/shipping.md",
+        "pstack/skills/poteto-mode/playbooks/trace-forensics.md",
+        "pstack/skills/poteto-mode/playbooks/visual-parity.md",
+        "pstack/skills/poteto-mode/playbooks/worktree-cleanup.md"
+      ],
+      "skill_md_paths_count": 63,
+      "tree_truncated": false,
+      "runtime_command_availability": "unverified"
+    },
+    "playwright_supporting_docs": {
+      "repo": "microsoft/playwright",
+      "url": "https://github.com/microsoft/playwright",
+      "commit": "242ff554bdfec45a4ca0ec6e4478452aad323af8",
+      "branch": "main",
+      "reviewed_paths": [
+        "docs/src/videos.md",
+        "docs/src/test-assertions-js.md",
+        "docs/src/test-configuration-js.md"
+      ]
+    },
+    "gates": [
+      "one-defect-one-pr",
+      "independent-verify-review-exact-head",
+      "browser-video-and-assertions",
+      "bounded-synthetic-adversarial-qa",
+      "human-login-payment-approval",
+      "human-merge-approval-no-auto-merge"
+    ]
   }
 }
