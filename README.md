@@ -54,5 +54,6 @@ The profiles (`starter`, `spec-driven`, `parallel`, `mcp-review`, `gui`, `memory
 - [English catalog](docs/CATALOG.en.md) / [Japanese catalog](docs/CATALOG.ja.md)
 - [Adoption experiments and metrics](docs/ADOPTION.md)
 - [Security, licenses and updates](docs/SECURITY.md)
+- [Separate memory-method review: Brainmaxxing (not included in the 25-item snapshot)](docs/MEMORY_REVIEW.md)
 
 MIT applies only to original files in this index. Each upstream keeps its own terms and licenses. No Anthropic affiliation or endorsement is implied.
