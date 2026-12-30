@@ -1,0 +1,343 @@
+{
+  "schema_version": 1,
+  "reviewed_at_utc": "2026-12-30T15:48:14+00:00",
+  "entries": [
+    {
+      "repo": "poteto/noodle",
+      "url": "https://github.com/poteto/noodle",
+      "license": "MIT",
+      "branch": "main",
+      "commit": "82d2921c52370f23f29086de81ccfb600939c037",
+      "readme": "README.md",
+      "latest_stable_release": {
+        "tag_name": "v0.1.5",
+        "html_url": "https://github.com/poteto/noodle/releases/tag/v0.1.5",
+        "published_at": "2026-03-03T23:35:26Z",
+        "prerelease": false,
+        "commit": "eaa1d5cce36f73e33e81d4855bb2fc47e33d0b24"
+      },
+      "archived": false,
+      "reviewed_skill_paths": [
+        ".agents/skills/adversarial-review/SKILL.md",
+        ".agents/skills/ast-grep/SKILL.md",
+        ".agents/skills/brain/SKILL.md",
+        ".agents/skills/noodle/SKILL.md",
+        ".agents/skills/execute/SKILL.md",
+        ".agents/skills/quality/SKILL.md"
+      ],
+      "id": "noodle",
+      "classification": "workflow",
+      "license_refs": [
+        "LICENSE"
+      ],
+      "purpose_en": "Skill-driven Go orchestration; scheduler, execution, review and worktree-aware workflows.",
+      "purpose_ja": "Go製のスキル駆動型オーケストレーション。スケジュール・実行・レビュー・worktreeを含む。",
+      "review_en": "Requires a compatible agent runtime, repository instructions, Git and relevant Go/CLI setup. Skills may autonomously schedule work and execute commands; constrain scope, permissions, concurrency and reviews.",
+      "review_ja": "対応エージェント・リポ指示・Git・Go/CLI環境。自律スケジュールやコマンド実行は範囲・権限・並列数を制限。",
+      "rights_en": "MIT core; individual bundled skills have separate notices.",
+      "rights_ja": "MIT本体、同梱スキルの個別通知を確認。",
+      "verification": "metadata-readme-selected-skills-only",
+      "existing_catalog_reference": false
+    },
+    {
+      "repo": "cursor/plugins",
+      "url": "https://github.com/cursor/plugins",
+      "license": null,
+      "branch": "main",
+      "commit": "af458a9b16b38f5777f6961c27cd628910380dfa",
+      "readme": "README.md",
+      "latest_stable_release": null,
+      "archived": false,
+      "reviewed_skill_paths": [
+        "advisor/skills/advisor/SKILL.md",
+        "agent-compatibility/skills/check-agent-compatibility/SKILL.md",
+        "cli-for-agent/skills/cli-for-agents/SKILL.md",
+        "pstack/skills/show-me-your-work/SKILL.md",
+        "pstack/skills/tdd/SKILL.md"
+      ],
+      "id": "cursor-plugins",
+      "classification": "workflow",
+      "license_refs": [
+        "pstack/LICENSE",
+        "advisor/LICENSE",
+        "agent-compatibility/LICENSE"
+      ],
+      "purpose_en": "Plugin directory and specification; representative workflow skills for compatibility, CLI design, decision trails and TDD.",
+      "purpose_ja": "Cursorプラグイン仕様・一覧。互換性、CLI設計、判断証跡、TDDなど代表スキル。",
+      "review_en": "Cursor/compatible plugin harness as documented. Plugins may configure MCP, tools, external apps, credentials, and write project state; evaluate selected path only.",
+      "review_ja": "Cursor等の対応ハーネス。MCP・外部サービス・鍵・作業状態書込は選択プラグイン単位で確認。",
+      "rights_en": "No single repository SPDX detection; README says MIT, but individual plugin and third-party LICENSE files exist, verify selected component.",
+      "rights_ja": "リポ単一SPDX未検出、README MIT記載。各プラグイン・第三者LICENSEを個別確認。",
+      "verification": "metadata-readme-selected-skills-only",
+      "existing_catalog_reference": false
+    },
+    {
+      "repo": "poteto/how",
+      "url": "https://github.com/poteto/how",
+      "license": "MIT",
+      "branch": "main",
+      "commit": "b1ef42969ea7a2bb50aa26c2480274828a0385e7",
+      "readme": "README.md",
+      "latest_stable_release": null,
+      "archived": false,
+      "reviewed_skill_paths": [
+        "skills/how/SKILL.md"
+      ],
+      "id": "how",
+      "classification": "workflow",
+      "license_refs": [
+        "LICENSE"
+      ],
+      "purpose_en": "Architecture explanation-oriented Cursor skill, decomposes complex exploration and synthesizes findings.",
+      "purpose_ja": "コードベースの構造理解・説明。複雑な調査を分割し統合するCursorスキル。",
+      "review_en": "Compatible skill harness; keep repository exploration read-only by default; no approval inferred to spawn external agents or transmit code.",
+      "review_ja": "対応スキルハーネス。調査を既定で読取専用、外部エージェント・コード送信は別承認。",
+      "rights_en": "MIT; review plugin dependencies and inputs separately.",
+      "rights_ja": "MIT。依存と入力データを別途確認。",
+      "verification": "metadata-readme-selected-skills-only",
+      "existing_catalog_reference": false
+    },
+    {
+      "repo": "poteto/verification-skill-example",
+      "url": "https://github.com/poteto/verification-skill-example",
+      "license": null,
+      "branch": "main",
+      "commit": "d5abe70d0d8c671672b6cef4069363f26c488feb",
+      "readme": "README.md",
+      "latest_stable_release": null,
+      "archived": false,
+      "reviewed_skill_paths": [
+        ".cursor/skills/verify-atlas/SKILL.md"
+      ],
+      "id": "verification-example",
+      "classification": "workflow",
+      "license_refs": [],
+      "purpose_en": "Fictional project-local verification example and feature map; driver scripts intentionally absent.",
+      "purpose_ja": "架空プロジェクトのローカル検証スキル・機能マップの例。ドライバは意図的に未同梱。",
+      "review_en": "Reference only: its named driver/isolated checkout, browser, ports and data setup are not runnable from the repository. Recreate a generic contract, not its content; no real auth injection.",
+      "review_ja": "参考限定。ドライバなしのため再現可能な製品ではない。一般的な証跡契約を独自設計し、認証情報投入なし。",
+      "rights_en": "No standard license detected; README calls it a private reference despite GitHub public visibility. Link only; do not copy skill/example files.",
+      "rights_ja": "標準ライセンス未検出、公開GitHubだがREADMEはprivate referenceと記載。リンクのみ、内容・スキル再配布なし。",
+      "verification": "metadata-readme-selected-skills-only",
+      "existing_catalog_reference": false
+    },
+    {
+      "repo": "antithesishq/bombadil",
+      "url": "https://github.com/antithesishq/bombadil",
+      "license": "MIT",
+      "branch": "main",
+      "commit": "7e3056c32f31b85a186230ad52d779778df79b29",
+      "readme": "README.md",
+      "latest_stable_release": {
+        "tag_name": "v0.9.0",
+        "html_url": "https://github.com/antithesishq/bombadil/releases/tag/v0.9.0",
+        "published_at": "2026-12-17T15:49:22Z",
+        "prerelease": false,
+        "commit": "9332fc4fdf07f5ad93e98d9ba52f81a9f0227b9a"
+      },
+      "archived": false,
+      "reviewed_skill_paths": [
+        ".agents/skills/fuzzing-with-bombadil/SKILL.md",
+        ".agents/skills/hegel-review/SKILL.md",
+        ".agents/skills/hegel/SKILL.md",
+        ".agents/skills/writing-bombadil-specifications/SKILL.md",
+        ".agents/skills/investigating-bombadil-failures/SKILL.md"
+      ],
+      "id": "bombadil",
+      "classification": "workflow",
+      "license_refs": [
+        "LICENCE"
+      ],
+      "purpose_en": "Property-based UI testing that explores browser and terminal actions, properties and failure traces.",
+      "purpose_ja": "ブラウザ・端末UIの性質ベーステスト。探索・性質・失敗証跡。",
+      "review_en": "Installed tool and supported browser/terminal environment per official docs. Fuzz only synthetic sandbox; bound steps/time, no purchases/sends, no production sessions or secrets.",
+      "review_ja": "公式手順に従う対応ブラウザ/端末。探索は隔離合成UIのみ、時間・ステップ上限、購入・送信・本番接続禁止。",
+      "rights_en": "MIT root LICENCE; bundled skills and dependencies separate.",
+      "rights_ja": "MIT本体LICENCE。スキル・依存条件は別。",
+      "verification": "metadata-readme-selected-skills-only",
+      "existing_catalog_reference": false
+    },
+    {
+      "repo": "max-sixty/worktrunk",
+      "url": "https://github.com/max-sixty/worktrunk",
+      "license": "Apache-2.0",
+      "branch": "main",
+      "commit": "14f42f3fbcf2b3a6c80ad7c843606a737fae9e95",
+      "readme": "README.md",
+      "latest_stable_release": {
+        "tag_name": "v0.86.0",
+        "html_url": "https://github.com/max-sixty/worktrunk/releases/tag/v0.86.0",
+        "published_at": "2026-12-30T11:29:50Z",
+        "prerelease": false,
+        "commit": "14f42f3fbcf2b3a6c80ad7c843606a737fae9e95"
+      },
+      "archived": false,
+      "reviewed_skill_paths": [],
+      "id": "worktrunk",
+      "classification": "runtime",
+      "license_refs": [
+        "LICENSE-APACHE",
+        "LICENSE-MIT"
+      ],
+      "purpose_en": "Git worktree management CLI for concurrent branches and agents.",
+      "purpose_ja": "並列ブランチ・エージェント向けGit worktree管理CLI。",
+      "review_en": "Git and CLI; optional shell integration, hooks and post-start commands can execute; avoid automatic merge, dependency installs and branch deletion. Worktree is not a security sandbox.",
+      "review_ja": "Git/CLI。任意shell統合・hooks/起動コマンド実行あり。自動マージ・依存インストール・ブランチ削除を避ける。worktreeはセキュリティ隔離ではない。",
+      "rights_en": "GitHub Apache-2.0 detection; README states MIT OR Apache-2.0 and both root license files exist.",
+      "rights_ja": "GitHub検出Apache-2.0、README MIT OR Apache-2.0、両ライセンスファイルあり。",
+      "verification": "metadata-readme-selected-skills-only",
+      "existing_catalog_reference": false
+    },
+    {
+      "repo": "ruvnet/ruflo",
+      "url": "https://github.com/ruvnet/ruflo",
+      "license": "MIT",
+      "branch": "main",
+      "commit": "f991fe5ddaf61b5fb33d514d6835bdcf5c8f7e9e",
+      "readme": "README.md",
+      "latest_stable_release": {
+        "tag_name": "v3.88.6",
+        "html_url": "https://github.com/ruvnet/ruflo/releases/tag/v3.88.6",
+        "published_at": "2026-12-30T13:00:22Z",
+        "prerelease": false,
+        "commit": "8e86f2d094c9b6ddf351f2408cbdf1dd3140388a"
+      },
+      "archived": false,
+      "reviewed_skill_paths": [],
+      "id": "ruflo",
+      "classification": "runtime",
+      "license_refs": [
+        "LICENSE"
+      ],
+      "purpose_en": "Meta-harness for agents, hooks, orchestration, MCP and memory; already in the main 25-item catalog.",
+      "purpose_ja": "エージェント・フック・調整・MCP・記憶の統合ハーネス。既存25件に掲載済み。",
+      "review_en": "Specific install modes and Claude Code versions differ; README reports default read + ask for console control, but mods run with user permissions. Treat configuration as privileged; no concurrent duplicate schedulers.",
+      "review_ja": "導入モード・Claude Code版依存。READMEのconsole control既定read+askは全体保証ではない。modsはユーザ権限。複数スケジューラ併用しない。",
+      "rights_en": "MIT repository; component terms, services and plugins distinct.",
+      "rights_ja": "MITリポ。サービス・プラグイン・各構成要素条件は別。",
+      "verification": "metadata-readme-selected-skills-only",
+      "existing_catalog_reference": true
+    },
+    {
+      "repo": "NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "license": "NOASSERTION",
+      "branch": "main",
+      "commit": "2aa817edec7243ecb120a6511290a13224b3997d",
+      "readme": "README.md",
+      "latest_stable_release": {
+        "tag_name": "v1.1.2",
+        "html_url": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.2",
+        "published_at": "2026-12-28T02:40:07Z",
+        "prerelease": false,
+        "commit": "d8778557d325ba4ad5c7da02ec9717c7e7b72e66"
+      },
+      "archived": false,
+      "reviewed_skill_paths": [],
+      "id": "hermes-agent",
+      "classification": "runtime",
+      "license_refs": [
+        "LICENSE"
+      ],
+      "purpose_en": "General-purpose agent runtime, persistent memory, delegation, tool backends and self-improving skills.",
+      "purpose_ja": "汎用エージェント実行基盤、永続記憶・委任・複数ツールバックエンド・自己改善スキル。",
+      "review_en": "Installer/tool dependencies and provider choice matter; local/Docker/SSH/cloud execution backends differ. Do not enable agents, memory write-back, messaging or external providers without approval.",
+      "review_ja": "インストーラ依存・モデル提供先確認。local/Docker/SSH/cloudは別境界。実行・記憶書込・メッセージ・外部提供先は個別承認。",
+      "rights_en": "GitHub NOASSERTION; README MIT, LICENSE includes third-party credential/fork notice requiring separate Google OAuth client. Provider and component terms distinct.",
+      "rights_ja": "GitHub NOASSERTION。README MIT、LICENSEにはGoogle OAuthクライアントをforkで再利用しない条件。提供先・構成要素別条件。",
+      "verification": "metadata-readme-selected-skills-only",
+      "existing_catalog_reference": false
+    },
+    {
+      "repo": "mem0ai/mem0",
+      "url": "https://github.com/mem0ai/mem0",
+      "license": "Apache-2.0",
+      "branch": "main",
+      "commit": "01e71093f862b7a76d83384433f7be3a955da06e",
+      "readme": "README.md",
+      "latest_stable_release": {
+        "tag_name": "ts-v3.3.1",
+        "html_url": "https://github.com/mem0ai/mem0/releases/tag/ts-v3.3.1",
+        "published_at": "2026-09-25T17:36:35Z",
+        "prerelease": false,
+        "commit": "94c3fe9f238f3dbf29c9ce98643bd71eb13077cd"
+      },
+      "archived": false,
+      "reviewed_skill_paths": [],
+      "id": "mem0",
+      "classification": "runtime",
+      "license_refs": [
+        "LICENSE"
+      ],
+      "purpose_en": "Persistent memory abstraction with local/self-hosted and hosted options.",
+      "purpose_ja": "永続記憶レイヤ。ローカル/自前サーバとホスト型の選択肢。",
+      "review_en": "Python/npm or self-hosted/cloud; embeddings, extraction and vectors can invoke external providers even if storage is local. No auto signup; require explicit tenant scope, retention, delete/export and redaction tests.",
+      "review_ja": "Python/npm、自前/クラウド。保存先がローカルでも抽出・埋込みが外部通信する場合あり。自動登録なし。テナント範囲・保持・削除/出力・秘匿化を検証。",
+      "rights_en": "Apache-2.0 repository, cloud service and selected provider terms separate.",
+      "rights_ja": "Apache-2.0。クラウド・モデル提供先条件は別。",
+      "verification": "metadata-readme-selected-skills-only",
+      "existing_catalog_reference": false
+    },
+    {
+      "repo": "BerriAI/litellm",
+      "url": "https://github.com/BerriAI/litellm",
+      "license": "NOASSERTION",
+      "branch": "main",
+      "commit": "8b59da61b22b6a48d8842c854eb7f3601455e4c5",
+      "readme": "README.md",
+      "latest_stable_release": {
+        "tag_name": "v1.116.0",
+        "html_url": "https://github.com/BerriAI/litellm/releases/tag/v1.116.0",
+        "published_at": "2026-12-29T23:57:19Z",
+        "prerelease": false,
+        "commit": "ebddb944097ff8699a4b6c9478b7f08287c2cbcb"
+      },
+      "archived": false,
+      "reviewed_skill_paths": [],
+      "id": "litellm",
+      "classification": "runtime",
+      "license_refs": [
+        "LICENSE",
+        "litellm/enterprise/LICENSE"
+      ],
+      "purpose_en": "Model API adapter and gateway for routing, authentication, cost records and observability.",
+      "purpose_ja": "モデルAPIアダプタ・ゲートウェイ。ルーティング、認証、費用管理、実行観測。",
+      "review_en": "Python SDK/gateway, specific provider keys and routing. Verify callbacks/logs and credential redaction, fixed endpoint/allowlist, no automatic fallback/cost; keep proxy local until approved.",
+      "review_ja": "Python SDK/ゲートウェイ、提供先鍵とルーティング。ログ/callback秘匿化、固定endpoint・許可リスト、無断fallback・課金なし。承認までローカル。",
+      "rights_en": "GitHub NOASSERTION; root LICENSE says MIT outside enterprise-restricted directory, enterprise terms separate. Provider terms/cost separate.",
+      "rights_ja": "GitHub NOASSERTION、本体LICENSEはenterprise制限ディレクトリ外MIT、enterprise別条件。提供先条件・費用別。",
+      "verification": "metadata-readme-selected-skills-only",
+      "existing_catalog_reference": false
+    }
+  ],
+  "browser_comparison": {
+    "repo": "h4ckf0r0day/obscura",
+    "url": "https://github.com/h4ckf0r0day/obscura",
+    "description": "The headless browser for AI agents and web scraping",
+    "license": "Apache-2.0",
+    "license_path": "LICENSE",
+    "commit": "d7f03a4f6effda4907c6ea2464120dc30bff32c5",
+    "readme_path": "README.md",
+    "branch": "main",
+    "latest_stable_release": {
+      "tag_name": "v0.3.0",
+      "html_url": "https://github.com/h4ckf0r0day/obscura/releases/tag/v0.3.0",
+      "published_at": "2026-12-27T18:33:58Z",
+      "prerelease": false,
+      "commit": "3714d27a5fd620052bc95f129dd0ce218a858291"
+    },
+    "classification": "separate-browser-comparison",
+    "verification": "metadata-readme-integration-docs-only",
+    "reviewed_integration_docs": [
+      "docs/Use-with-Puppeteer.md",
+      "docs/Use-with-Playwright.md",
+      "docs/Use-the-MCP-server.md"
+    ],
+    "benchmark_source": {
+      "repo": "h4ckf0r0day/obscura-benchmark",
+      "commit": "2d7bc304fbb7ebefc44f770938192e3cede87dbd",
+      "readme": "README.md",
+      "verification": "author-reported-benchmarks-only"
+    }
+  }
+}

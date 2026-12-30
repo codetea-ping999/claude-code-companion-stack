@@ -52,5 +52,6 @@ python3 -m unittest discover -s tests -v
 - [最小実験の合格条件](docs/ADOPTION.md)
 - [権限・データ・ライセンス](docs/SECURITY.md)
 - [記憶・振り返りの追加候補：Brainmaxxing（25件の一覧とは別資料）](docs/MEMORY_REVIEW.md)
+- [ソフトウェアファクトリー：工程・実行基盤10候補（既存1件重複）](docs/SOFTWARE_FACTORY.md)
 
 MITライセンスはこのリポジトリの独自コード・文書に限ります。各上流の条件を尊重し、Anthropicとの提携・公式認定を示すものではありません。
